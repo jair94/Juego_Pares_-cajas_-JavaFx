@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"application"},{"l":"application.logic"},{"l":"application.model"},{"l":"application.ui"}];updateSearchResults();
